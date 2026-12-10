@@ -15,9 +15,7 @@ I work mostly with small businesses and solo founders who have the data but not 
 
 | Project | What it is |
 | --- | --- |
-| [Portfolio-Projects](https://github.com/Menyawii/Portfolio-Projects) | Eight projects in one repo, a folder each: the Automatidata, TikTok and Waze case studies with a notebook and an executive summary for every stage, the two BI builds below, a Spotify streaming analysis, and two published Power BI reports. |
-| [Cyclistic Bike-Share](https://github.com/Menyawii/Portfolio-Projects/tree/main/Cyclistic-Bike-Share) | BigQuery and Tableau: where a bike-share operator should put its next stations in New York City. |
-| [Google Fiber Repeat Calls](https://github.com/Menyawii/Portfolio-Projects/tree/main/Google-Fiber-Repeat-Calls) | BigQuery and Tableau: how often customers call support again, and which markets and problem types drive it. |
+| [Portfolio-Projects](https://github.com/Menyawii/Portfolio-Projects) | Eight projects in one repo, a folder each: the Automatidata, TikTok and Waze case studies with a notebook and an executive summary for every stage, two BI builds in BigQuery and Tableau ([Cyclistic Bike-Share](https://github.com/Menyawii/Portfolio-Projects/tree/main/Cyclistic-Bike-Share) and [Google Fiber Repeat Calls](https://github.com/Menyawii/Portfolio-Projects/tree/main/Google-Fiber-Repeat-Calls)), a Spotify streaming analysis, and two published Power BI reports. |
 | [HADIR](https://github.com/Menyawii/HADIR) | Team graduation project: a facial-recognition attendance system. My part was the machine learning, face recognition and the liveness check. |
 | [Used-Cars-Dataset](https://github.com/Menyawii/Used-Cars-Dataset) | A Craigslist used-car dataset I collected with my own scraper, plus the exploratory analysis on top of it. |
 
